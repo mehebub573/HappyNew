@@ -1,0 +1,6 @@
+{
+  "name": "Mehebub & Sarika — New Year 2027",
+  "description": "A romantic interactive rooftop New Year 2027 story from Mehebub (Mehu) to Sarika, complete with Bengali letter, memories gallery, animated cats, quiz, fireworks, and music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
